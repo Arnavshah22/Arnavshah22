@@ -14,7 +14,7 @@
 
 ---
 
-# 🚀 Tech Stack (Complete)
+# 🚀 Tech Stack 
 
 ### **Languages**
 <p>
@@ -93,7 +93,7 @@
 
 ---
 
-# 🏆 GitHub Achievements (Fixed)
+# 🏆 GitHub Achievements 
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Arnavshah22&theme=algolia&no-frame=true&margin-w=15&row=2&column=4" />
@@ -101,7 +101,7 @@
 
 ---
 
-# 🌟 Featured Projects (Detailed)
+# 🌟 Featured Projects 
 
 ## 🛰 Dual-Image Super Resolution for Optical Satellite Imagery  
 🔗 https://github.com/Arnavshah22/Dual-Image-Super-Resolution-for-optical-Satellite-Imagery  
@@ -128,6 +128,7 @@
 ---
 
 ## 🎉 Ananta’25 – GSFC University Fest Platform (5,000+ Users)
+  🔗 Website- https://www.anantagsfcu.in/
 
 - Led development of the **official fest platform**, used by 5,000+ students & faculty.  
 - Built modular system: **Event Engine, QR Pass System, Sponsor Panel, Admin Console, Digital Vault**.  
