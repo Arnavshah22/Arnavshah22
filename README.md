@@ -64,12 +64,12 @@
 - Custom fusion using **feature concatenation & channel attention**.  
 - Built full PyTorch training ecosystem (dataloaders, augmentations, PSNR/SSIM).  
 - Created visualization utilities for satellite super-resolution analysis.  
-- Achieved strong results on Sentinel-2 datasets.  
+- Achieved strong results on ProbaV Dataset
 
 ---
 
 ## 🌈 SAR Image Colorization  
-- Stage 1: **ID-CNN Despeckling** removed heavy multiplicative speckle noise → +10 dB PSNR improvement.  
+- Stage 1: **U-net Despeckling** removed heavy multiplicative speckle noise → +10 dB PSNR improvement.  
 - Stage 2: **Pix2Pix GAN** for SAR → RGB color translation using PatchGAN discriminator.  
 - Strong alignment with real-world satellite processing workflows.  
 - Built CLI + web inference-ready pipeline.  
