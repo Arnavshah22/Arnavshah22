@@ -88,6 +88,7 @@
 ---
 
 ## 🎉 Ananta’25 Platform (5,000+ Users)
+🔗 Link:https://www.anantagsfcu.in/  
 - Led the web team as **Web Head** for GSFC University's flagship cultural fest.  
 - Built QR-based registration, event schedule system, digital vault, chatbot & dashboard.  
 - Worked with cross-functional teams (Marketing, Logistics, Sponsorship).  
