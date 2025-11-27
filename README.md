@@ -5,92 +5,85 @@
 
 ## 🚀 About Me
 
-- 🎓 CSE Undergrad (Batch 2022)
-- 💡 Full-Stack Developer & Deep Learning Engineer
-- 🧠 Experienced in building end-to-end AI pipelines (GANs, CNNs, Image Super-Resolution)
-- 🌐 Skilled in scalable production-level software development
-- 🚀 Passionate about creating AI/ML solutions that solve real-world problems  
-- 🔭 Currently working on advanced SAR image colorization & dual super-resolution models  
-- 🤝 Let’s collaborate and build something remarkable!
+- 🎓 CSE Undergrad (GSFC University, Batch 2022–2026)
+- 💡 Full-Stack Developer with strong experience in production-grade applications
+- 🧠 Deep Learning Engineer focusing on GANs, Image Super-Resolution, Computer Vision & Satellite Imagery AI  
+- 🔥 Intern experience at **ONGC** & **VeravalOnline** building AI automation systems  
+- ⚙️ Strong DSA foundation (A*, Dijkstra, Graphs, DP, Trees, BFS/DFS)  
+- 🌐 Passionate about building impactful AI systems & scalable web platforms  
+- 🛰️ Research focus: SAR Image Colorization, Super-Resolution, CV Pipelines  
+- 🤝 Always open to collaborations in AI, ML, and Full Stack Development  
 
 ---
 
-## 🛠️ Tech Stack
+# 🚀 Tech Stack
 
-### **Frontend**
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
-
-### **Backend**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-![Express](https://img.shields.io/badge/Express.js-black?style=for-the-badge&logo=express)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi)
-![Flask](https://img.shields.io/badge/Flask-000?style=for-the-badge&logo=flask)
-
-### **AI / ML**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow)
-![NumPy](https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv)
-![GANs](https://img.shields.io/badge/GANs-black?style=for-the-badge)
-
-### **Databases**
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
-
-### **Cloud & DevOps**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase)
-![Vercel](https://img.shields.io/badge/Vercel-black?style=for-the-badge&logo=vercel)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-
-### **Tools**
-![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux)
+<p align="left">
+<img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript"/>
+<img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwindcss"/>
+<img src="https://img.shields.io/badge/Framer%20Motion-black?style=for-the-badge&logo=framer"/>
+<img src="https://img.shields.io/badge/Spline-7B4AE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus"/>
+<img src="https://img.shields.io/badge/Bubble-1E90FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Python%20Libraries-FFD43B?style=for-the-badge&logo=python"/>
+<img src="https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm"/>
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3"/>
+<img src="https://img.shields.io/badge/Java-F89820?style=for-the-badge&logo=oracle"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript"/>
+<img src="https://img.shields.io/badge/Vercel-black?style=for-the-badge&logo=vercel"/>
+<img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite"/>
+<img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux"/>
+</p>
 
 ---
 
-## 📌 Major Projects
+# 🌟 Featured Projects
 
-### 🔥 **Dual Super-Resolution (AI/ML)**
-- Developed a **dual-stage deep learning model** for high-quality image super-resolution  
-- Built using **PyTorch + GANs + CNN encoder-decoders**
-
----
-
-### 🚀 **SAR Image Colorization (GAN-based)**
-- Created a complete SAR → Optical colorization pipeline  
-- Implemented custom **GAN generator + discriminator** models  
-- Focused on **Sentinel-1 / Sentinel-2 datasets**
+| Project | Description |
+|--------|-------------|
+| 🛰 **Dual-Image Super Resolution** | Built a PyTorch-based deep learning pipeline using an **EDSR backbone with dual-input fusion**, achieving **22.7 dB PSNR** for satellite super-resolution. Uses residual blocks, channel fusion, and advanced SR techniques. |
+| 🌈 **SAR Image Colorization** | Two-stage pipeline combining **U-Net despeckling (+10 dB PSNR)** → **Pix2Pix GAN colorization**, solving the *Speckle Paradox* in SAR-to-optical translation with superior PSNR & SSIM results. |
+| 🎉 **Ananta — GSFC University Fest Platform** | Production-grade platform serving **5,000+ users**, built with React, Node.js, SQL, AWS, Cloudflare. Supports events, passes, sponsors, authentication & sessions with **99.9% uptime**. |
+| 🛋 **Furniture Rental Platform** | Full-stack rental marketplace built using **Next.js, TypeScript, MongoDB**, featuring search, categories, pagination, cart, JWT auth & secure checkout flows. |
 
 ---
 
-### 🌐 **Ananta025 Production Platform**
-- Full-stack platform serving **5000+ students**  
-- Stack: **Node.js, Cloudflare, MongoDB**  
-- Achieved **99.9% uptime**  
-- Handles events, registrations, user access, internal tools, etc.
+# 🏆 GitHub Achievements
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Arnavshah22&theme=darkhub&margin-w=15&no-frame=true" />
+</p>
 
 ---
 
-### 🛋 **Furniture Rental Web Application**
-- Full-stack rental marketplace using **Next.js, TypeScript, MongoDB**  
-- Secure JWT authentication  
-- Clean UI/UX + scalable architecture
+# 🏢 Experience
+
+### 💼 **Software Development Intern — VeravalOnline Pvt. Ltd. (June–July 2025)**
+- Boosted facial recognition attendance system accuracy to **95%** via caching & multithreading  
+- Built **NLP-powered Resume Scanning Engine** for automated shortlisting  
+- Delivered production-ready AI-driven modules integrated into HR automation systems  
+- ➤ From your resume: :contentReference[oaicite:0]{index=0}
 
 ---
 
-## 📊 GitHub Summary
+### 💼 **Software Development Intern — ONGC (Dec 2024 – Jan 2025)**
+- Built an **AI-driven maze solver** using A* & Dijkstra (98% shortest-path accuracy)  
+- Developed real-time Flask dashboard (**<2s latency**) for path visualization  
+- Enhanced image preprocessing with **OpenCV + PyWavelets**  
+- ➤ From your resume: :contentReference[oaicite:1]{index=1}
+
+---
+
+# 📊 GitHub Summary Cards
 
 <p align="center">
   <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Arnavshah22&theme=github_dark" />
@@ -108,11 +101,9 @@
 
 ---
 
-## 📫 Connect With Me
+# 🔗 Let’s Connect
 
-📩 **Email:** arnavshaw2015@gmail.com
-🔗 **LinkedIn:** https://www.linkedin.com/in/arnavshah-222004s
+[![LinkedIn](https://img.shields.io/badge/Arnav%20Shah-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/arnavshah-222004s)
 
-
----
-
+📧 **Email:** arnavshaw2015@gmail.com  
+📍 Vadodara, Gujarat  
