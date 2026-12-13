@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=160&section=header&text=Arnav%20Shah&fontSize=48&fontAlignY=35&desc=AI%20Engineer%20%C2%B7%20LLM%20agents%2C%20MCP%2C%20evals&descAlignY=58&descSize=18" alt="Arnav Shah, AI Engineer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:7c3aed&fontColor=ffffff&height=160&section=header&text=Arnav%20Shah&fontSize=48&fontAlignY=35&desc=AI%20Engineer%20%C2%B7%20LLM%20agents%2C%20MCP%2C%20evals&descAlignY=58&descSize=18" alt="Arnav Shah, AI Engineer" width="100%" />
 </p>
 
 AI engineer who builds LLM agents that are safe to run unattended: tools the model can't misuse, human approval gates before risky actions, and evals that catch regressions. Python and TypeScript. Vadodara, India.
