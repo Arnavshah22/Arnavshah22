@@ -2,9 +2,16 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:7c3aed&fontColor=ffffff&height=160&section=header&text=Arnav%20Shah&fontSize=48&fontAlignY=35&desc=AI%20Engineer%20%C2%B7%20LLM%20agents%2C%20MCP%2C%20evals&descAlignY=58&descSize=18" alt="Arnav Shah, AI Engineer" width="100%" />
 </p>
 
-AI engineer who builds LLM agents that are safe to run unattended: tools the model can't misuse, human approval gates before risky actions, and evals that catch regressions. Python and TypeScript. Vadodara, India.
+AI engineer who builds LLM agents that are safe to run unattended: tools the model can't misuse, findings a deterministic check replays before anyone acts on them, and evals that catch regressions. Python and TypeScript. Vadodara, India.
 
-## Experience
+## Now
+
+**Agent Engineer, CBBytes** · Jul 2026 to present
+
+- Built an autonomous QA agent (TypeScript, Playwright) that caught 9/9 planted storefront bugs with 0 false positives, then re-architected it in Python so every AI-reported bug is replay-verified by a deterministic checker before it can fail a run (691 tests).
+- Designed two provisioning agents on the Claude Agent SDK: a Domain Agent that sets DNS and SSL through the Cloudflare MCP server behind an operator purchase gate, and a Database Agent limited to 4 fixed MCP tools, with dry-run mode, retries and a per-call audit log.
+
+## Before
 
 - **Software Engineer Intern, CardTree Technologies (thedouble.ai)** · Dec 2025 to Jun 2026. Python/FastAPI RAG service with LLM entity and relation extraction and PageRank ranking; a Redis-queued DAG workflow engine connecting Salesforce, Gmail, Calendar, Calendly and Slack; a Next.js app serving about 800 users on AWS EC2.
 - **Full-Stack Engineer Intern, Encubatorr (TranQuility Inc.)** · Jul to Oct 2026. LLM drafting workflow with human approval gates that published 100+ posts; CorpNet LLC-filing integration for about 2.6K users.
